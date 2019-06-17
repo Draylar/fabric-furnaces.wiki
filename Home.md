@@ -1,8 +1,8 @@
 Wiki for basic furnace documentation.
 
 Fabric:
-  Speed boost: 1.5x
-  Fuel multiplier: 1.5x
+  - Speed boost: 1.5x
+  - Fuel multiplier: 1.5x
 
 Iron:
   Speed boost: 2x
