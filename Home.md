@@ -9,7 +9,7 @@ Iron:
   - Fuel multiplier: 2x
 
 Gold:
-  - Speed boost: 2.25x
+  - Speed boost: 3x
   - Fuel multiplier: 2x
 
 Diamond:
@@ -17,7 +17,7 @@ Diamond:
   - Fuel multiplier: 3x
 
 Obsidian:
-  - Speed boost: 3.5x
+  - Speed boost: 4x
   - Fuel multiplier: 2x
 
 Nether:
@@ -26,15 +26,15 @@ Nether:
 
 Emerald:
   - Speed boost: 8x
-  - Fuel multiplier: 5x
+  - Fuel multiplier: 8x
   - Dupe chance: 33%
 
 End:
   - Speed boost: 12x
-  - Fuel multiplier: 6x
+  - Fuel multiplier: 10x
   - Dupe chance: 66%
 
 Ethereal:
   - Speed boost: 32x
-  - Fuel multiplier: 10x
+  - Fuel multiplier: 16x
   - Dupe chance: 100%
