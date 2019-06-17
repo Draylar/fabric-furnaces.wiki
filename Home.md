@@ -5,33 +5,33 @@ Fabric:
   - Fuel multiplier: 1.5x
 
 Iron:
-  Speed boost: 2x
-  Fuel multiplier: 2x
+  - Speed boost: 2x
+  - Fuel multiplier: 2x
 
 Gold:
-  Speed boost: 2.25x
-  Fuel multiplier: 2x
+  - Speed boost: 2.25x
+  - Fuel multiplier: 2x
 
 Diamond:
-  Speed boost: 3.5x
-  Fuel multiplier: 3x
+  - Speed boost: 3.5x
+  - Fuel multiplier: 3x
 
 Obsidian:
-  Speed boost: 3.5x
-  Fuel multiplier: 2x
+  - Speed boost: 3.5x
+  - Fuel multiplier: 2x
 
 Nether:
-  Speed boost: 4.5x
-  Fuel multiplier: 3.5x
+  - Speed boost: 4.5x
+  - Fuel multiplier: 3.5x
 
 Emerald:
-  Speed boost: 8x
-  Fuel multiplier: 5x
+  - Speed boost: 8x
+  - Fuel multiplier: 5x
 
 End:
-  Speed boost: 12x
-  Fuel multiplier: 6x
+  - Speed boost: 12x
+  - Fuel multiplier: 6x
 
 Ethereal:
-  Speed boost: 32x
-  Fuel multiplier: 10x
+  - Speed boost: 32x
+  - Fuel multiplier: 10x
