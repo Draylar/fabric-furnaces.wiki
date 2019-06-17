@@ -27,11 +27,14 @@ Nether:
 Emerald:
   - Speed boost: 8x
   - Fuel multiplier: 5x
+  - Dupe chance: 33%
 
 End:
   - Speed boost: 12x
   - Fuel multiplier: 6x
+  - Dupe chance: 66%
 
 Ethereal:
   - Speed boost: 32x
   - Fuel multiplier: 10x
+  - Dupe chance: 100%
